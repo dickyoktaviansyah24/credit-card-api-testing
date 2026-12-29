@@ -1,0 +1,10 @@
+Requirement,Deskripsi,Test Case
+REQ-01,Pengajuan valid tersimpan,TC01
+REQ-02,NIK tepat 16 digit,TC02
+REQ-03,Umur minimal 21 tahun,TC03
+REQ-04,Penghasilan minimal Rp3.000.000,TC04
+REQ-05,Satu NIK satu pengajuan aktif,TC05
+REQ-06,API wajib token,TC06
+REQ-07,Field wajib divalidasi,TC07
+REQ-08,Status bisa dicek,TC08
+REQ-09,Bisa dipakai di Android dan iOS,TC09; TC10

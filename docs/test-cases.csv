@@ -1,0 +1,11 @@
+ID,Requirement,Skenario,Langkah,Expected,Priority,Status SIT
+TC01,REQ-01,Pengajuan data valid,POST data lengkap,"HTTP 201, status SUBMITTED",High,PASS
+TC02,REQ-02,NIK 15 digit,POST nik 15 digit,HTTP 400,High,FAIL (BUG-001)
+TC03,REQ-03,Umur 20 tahun,POST age=20,HTTP 422,High,PASS
+TC04,REQ-04,Penghasilan di bawah minimum,POST income=2999999,HTTP 422,High,PASS
+TC05,REQ-05,Pengajuan ganda NIK sama,POST data TC01 lagi,HTTP 409,High,FAIL (BUG-002)
+TC06,REQ-06,Tanpa token,POST tanpa Authorization,HTTP 401,High,PASS
+TC07,REQ-07,Field wajib kosong,POST hanya nik,HTTP 400,Medium,PASS
+TC08,REQ-08,Cek status,GET /applications/{id},HTTP 200,Medium,PASS
+TC09,REQ-09,Form di Android,Isi dan kirim dari HP Android,Nomor pengajuan tampil,High,NOT RUN (belum ada aplikasi)
+TC10,REQ-09,Form di iOS,Isi dan kirim dari iPhone,Nomor pengajuan tampil,High,NOT RUN (belum ada aplikasi)
