@@ -1,4 +1,4 @@
-# Portofolio QA Manual: Pengajuan Kartu Kredit (Simulasi)
+# QA Manual: Pengajuan Kartu Kredit (Simulasi)
 
 > Proyek latihan pribadi. Semua data, API, dan aturan bisnis adalah **dummy**, bukan milik bank atau perusahaan mana pun.
 
